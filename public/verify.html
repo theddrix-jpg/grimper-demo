@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Vérification - Grimper Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="logo">Grimper.ch</div>
+  </div>
+
+  <div class="container">
+    <h1>Vérification</h1>
+    <p>Entre ton email ou ton numéro pour recevoir un code (démo).</p>
+
+    <input id="contact" class="input" placeholder="Email ou téléphone" />
+
+    <button id="sendBtn" class="btn teal">Recevoir le code</button>
+
+    <div id="demoCodeBox" class="notice" style="display:none;"></div>
+
+    <p class="subtle" style="margin-top:16px;">Entre le code reçu:</p>
+    <div class="row" style="justify-content:center;">
+      <input class="otpbox" maxlength="1" inputmode="numeric">
+      <input class="otpbox" maxlength="1" inputmode="numeric">
+      <input class="otpbox" maxlength="1" inputmode="numeric">
+      <input class="otpbox" maxlength="1" inputmode="numeric">
+      <input class="otpbox" maxlength="1" inputmode="numeric">
+      <input class="otpbox" maxlength="1" inputmode="numeric">
+    </div>
+
+    <button id="verifyBtn" class="btn green">Valider</button>
+
+    <p id="msg" class="subtle"></p>
+  </div>
+
+  <script src="verify.js"></script>
+</body>
+</html>

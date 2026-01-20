@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mon abonnement - Grimper Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="logo">Grimper.ch</div>
+  </div>
+
+  <div class="container">
+    <h1>Mon abonnement</h1>
+    <div class="hr"></div>
+
+    <div id="statusBadge" class="badge">Chargement…</div>
+
+    <div class="card">
+      <table class="table">
+        <tr><td><b>Nom</b></td><td id="fullName"></td></tr>
+        <tr><td><b>Formule</b></td><td id="membershipType"></td></tr>
+        <tr><td><b>Date début</b></td><td id="startDate"></td></tr>
+        <tr><td><b>Date fin</b></td><td id="endDate"></td></tr>
+        <tr><td><b>Prix mensuel</b></td><td id="monthlyPrice"></td></tr>
+        <tr><td><b>Dernier paiement</b></td><td id="lastPayment"></td></tr>
+        <tr><td><b>Blocage / incident</b></td><td id="issue"></td></tr>
+        <tr><td><b>Note</b></td><td id="note"></td></tr>
+      </table>
+    </div>
+
+    <button id="logoutBtn" class="btn orange">Se déconnecter</button>
+    <p id="msg" class="subtle"></p>
+  </div>
+
+  <script src="account.js"></script>
+</body>
+</html>
